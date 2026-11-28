@@ -9,7 +9,8 @@ from pathlib import Path
 import matplotlib.dates as mdates
 import matplotlib.pyplot as plt
 import pandas as pd
-import signalplot
+
+plt.style.use(Path(__file__).with_name("article.mplstyle"))
 
 logging.basicConfig(
     level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s"
@@ -17,7 +18,6 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 # Set publication-quality style
 plt.style.use("seaborn-v0_8-whitegrid")
-signalplot.apply(font_family="serif")
 
 
 def plot_time_series(
